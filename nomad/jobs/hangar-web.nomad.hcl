@@ -16,7 +16,7 @@ job "hangar-web" {
       driver = "podman"
 
       config {
-        image = "localhost:5000/hangar-web:latest"
+        image = "registry.service.consul:5000/hangar-web:latest"
         ports = ["http"]
       }
 
